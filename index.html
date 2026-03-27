@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whisper Ear Care — Amazon Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal:        #5ccfe6;
+      --teal-light:  #e8f9fd;
+      --teal-mid:    #b8eef7;
+      --teal-dark:   #35b8d4;
+      --teal-deep:   #1a8fa8;
+      --gray:        #808080;
+      --gray-light:  #f4f6f8;
+      --gray-soft:   #e8ecef;
+      --text-dark:   #1a2332;
+      --text-mid:    #3d4f62;
+      --text-light:  #8a9bb0;
+      --white:       #ffffff;
+      --amazon:      #FF9900;
+      --amazon-dark: #e47911;
+      --card-shadow: 0 1px 4px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+    }
+
+    html, body { min-height: 100vh; }
+
+    body {
+      font-family: 'Amazon Ember', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f7fbfd;
+      color: var(--text-dark);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ══════════════════════════════════
+       TOP ANNOUNCEMENT BANNER
+    ══════════════════════════════════ */
+    .announcement {
+      background: var(--teal);
+      color: #fff;
+      text-align: center;
+      padding: 9px 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .announcement span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      opacity: 0.95;
+    }
+    .announcement span::before {
+      content: '✦';
+      font-size: 0.6rem;
+    }
+
+    /* ══════════════════════════════════
+       HEADER — Whisper brand-first
+    ══════════════════════════════════ */
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-soft);
+      padding: 0 48px;
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 18px 0;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-logo-box img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 36px;
+      background: var(--gray-soft);
+      flex-shrink: 0;
+    }
+
+    .brand-text-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .brand-name {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.8px;
+      line-height: 1;
+    }
+    .brand-name em {
+      color: var(--teal-dark);
+      font-style: normal;
+    }
+    .brand-tagline {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--text-light);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 18px 0;
+    }
+    .nav-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all .2s ease;
+      border: 1.5px solid transparent;
+      color: var(--text-mid);
+    }
+    .nav-pill:hover {
+      background: var(--teal-light);
+      border-color: var(--teal-mid);
+      color: var(--teal-deep);
+    }
+    .nav-pill.active {
+      background: var(--teal);
+      color: #fff;
+      border-color: var(--teal);
+    }
+    .nav-dot {
+      width: 6px; height: 6px;
+      background: var(--teal);
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .nav-pill.active .nav-dot { background: rgba(255,255,255,0.7); }
+
+    /* ══════════════════════════════════
+       HERO SECTION
+    ══════════════════════════════════ */
+    .hero {
+      background: linear-gradient(135deg, #eaf8fc 0%, #f7fbfd 45%, #f0f9fb 100%);
+      border-bottom: 1px solid var(--teal-mid);
+      padding: 52px 48px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      right: -80px; top: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(92,207,230,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      left: 30%; bottom: -60px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(92,207,230,0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-left { flex: 1; max-width: 620px; position: relative; z-index: 1; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(92,207,230,0.12);
+      border: 1px solid rgba(92,207,230,0.35);
+      color: var(--teal-deep);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+    }
+    .hero-badge::before { content: '🌊'; font-size: 0.8rem; }
+
+    .hero-title {
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      line-height: 1.12;
+      letter-spacing: -1px;
+      margin-bottom: 14px;
+    }
+    .hero-title .accent { color: var(--teal-dark); }
+
+    .hero-desc {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+      font-weight: 400;
+      max-width: 500px;
+      margin-bottom: 28px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .hero-stat-val {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+    .hero-stat-val .unit { font-size: 1rem; font-weight: 600; color: var(--teal-dark); }
+    .hero-stat-lbl {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+    }
+    .hero-stat-stars { color: var(--amazon); font-size: 0.8rem; line-height: 1; margin-top: 1px; }
+
+    .hero-right {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-badge-card {
+      background: var(--white);
+      border: 1px solid var(--gray-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      min-width: 100px;
+      box-shadow: var(--card-shadow);
+      text-align: center;
+    }
+    .hero-badge-card .icon { font-size: 1.6rem; }
+    .hero-badge-card .val {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1.1;
+    }
+    .hero-badge-card .lbl {
+      font-size: 0.62rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ══════════════════════════════════
+       FILTER / CATEGORY BAR
+    ══════════════════════════════════ */
+    .filter-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-soft);
+      padding: 0 48px;
+      display: flex;
+      align-items: center;
+      gap: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .filter-tab {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 14px 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-light);
+      border-bottom: 2.5px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all .2s ease;
+      user-select: none;
+      background: none;
+      border-left: none;
+      border-right: none;
+      border-top: none;
+    }
+    .filter-tab:hover {
+      color: var(--teal-dark);
+      background: var(--teal-light);
+    }
+    .filter-tab.active {
+      color: var(--teal-dark);
+      border-bottom-color: var(--teal);
+    }
+    .filter-tab .count {
+      background: var(--teal-light);
+      color: var(--teal-deep);
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .filter-tab.active .count {
+      background: var(--teal);
+      color: #fff;
+    }
+
+    /* ══════════════════════════════════
+       MAIN GRID
+    ══════════════════════════════════ */
+    .main-wrap {
+      padding: 36px 48px 56px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+
+    .grid-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .grid-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-mid);
+    }
+    .grid-title strong { color: var(--text-dark); }
+
+    .sort-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+    .sort-chip {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 12px;
+      background: var(--white);
+      border: 1px solid var(--gray-soft);
+      border-radius: 20px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-mid);
+      cursor: pointer;
+      transition: all .15s ease;
+    }
+    .sort-chip:hover, .sort-chip.active {
+      background: var(--teal-light);
+      border-color: var(--teal-mid);
+      color: var(--teal-deep);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    /* ══════════════════════════════════
+       PRODUCT CARD — Whisper brand feel
+    ══════════════════════════════════ */
+    .product-card {
+      background: var(--white);
+      border-radius: 12px;
+      border: 1px solid var(--gray-soft);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      cursor: pointer;
+      transition:
+        transform 0.28s cubic-bezier(.2,.8,.3,1.1),
+        box-shadow 0.28s ease,
+        border-color 0.2s ease;
+      box-shadow: var(--card-shadow);
+      animation: fadeUp 0.45s ease both;
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow:
+        0 0 0 2px var(--teal),
+        0 16px 40px rgba(92,207,230,0.18),
+        0 4px 12px rgba(0,0,0,0.08);
+      border-color: var(--teal);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .product-card:nth-child(1)  { animation-delay: .04s; }
+    .product-card:nth-child(2)  { animation-delay: .08s; }
+    .product-card:nth-child(3)  { animation-delay: .12s; }
+    .product-card:nth-child(4)  { animation-delay: .16s; }
+    .product-card:nth-child(5)  { animation-delay: .20s; }
+    .product-card:nth-child(6)  { animation-delay: .24s; }
+    .product-card:nth-child(7)  { animation-delay: .28s; }
+    .product-card:nth-child(8)  { animation-delay: .32s; }
+    .product-card:nth-child(9)  { animation-delay: .36s; }
+    .product-card:nth-child(10) { animation-delay: .40s; }
+
+    /* card image area */
+    .card-img {
+      position: relative;
+      background: linear-gradient(155deg, #f4fbfd 0%, #eaf6fb 100%);
+      height: 195px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--gray-soft);
+      flex-shrink: 0;
+    }
+    .card-img img {
+      max-height: 160px;
+      max-width: 82%;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.35s cubic-bezier(.2,.8,.3,1.1);
+    }
+    .product-card:hover .card-img img {
+      transform: scale(1.06) translateY(-4px);
+    }
+
+    /* badges */
+    .badge {
+      position: absolute;
+      top: 9px; left: 9px;
+      font-size: 0.58rem;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 5px;
+      color: #fff;
+      line-height: 1.4;
+    }
+    .badge-choice { background: linear-gradient(135deg, #FF9900, #e07000); }
+    .badge-seller { background: linear-gradient(135deg, #e05c00, #c44000); }
+    .badge-new    { background: linear-gradient(135deg, var(--teal-dark), var(--teal-deep)); }
+    .badge-pet    { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+
+    .asin-tag {
+      position: absolute;
+      bottom: 8px; right: 8px;
+      background: rgba(26,35,50,0.7);
+      color: rgba(255,255,255,0.85);
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* card body */
+    .card-body {
+      padding: 14px 14px 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 9px;
+    }
+
+    .card-name {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      transition: color .2s;
+    }
+    .product-card:hover .card-name { color: var(--teal-deep); }
+
+    /* stars */
+    .stars-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .stars-visual {
+      display: flex;
+      align-items: center;
+      gap: 1px;
+      line-height: 1;
+    }
+    .stars-visual .s { font-size: 0.9rem; }
+    .s-full, .s-half { color: var(--amazon); }
+    .s-empty { color: #dde2e8; }
+    .rating-val {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: #c45000;
+    }
+    .review-ct {
+      font-size: 0.7rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+    .review-ct a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      transition: color .2s, text-decoration-color .2s;
+    }
+    .review-ct a:hover { color: var(--teal-dark); text-decoration-color: var(--teal-dark); }
+
+    /* rank pill */
+    .rank-pill {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 5px;
+      background: var(--teal-light);
+      border: 1px solid rgba(92,207,230,0.25);
+      border-radius: 7px;
+      padding: 5px 8px;
+    }
+    .rank-icon { font-size: 0.7rem; margin-top: 1px; flex-shrink: 0; }
+    .rank-text { display: flex; flex-direction: column; gap: 1px; }
+    .rank-main {
+      font-size: 0.67rem;
+      font-weight: 700;
+      color: var(--text-mid);
+      line-height: 1.2;
+    }
+    .rank-sub {
+      font-size: 0.62rem;
+      font-weight: 600;
+      color: var(--teal-deep);
+      line-height: 1.2;
+    }
+
+    /* price + cta */
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .price-line {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+    .price-dollar {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      align-self: flex-start;
+      margin-top: 3px;
+    }
+    .price-val {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+    .prime-badge {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: #00A8CC;
+      align-self: flex-end;
+    }
+    .prime-badge::before {
+      content: '';
+      display: inline-block;
+      width: 10px; height: 10px;
+      background: #00A8CC;
+      border-radius: 50%;
+      opacity: 0.5;
+    }
+
+    .amazon-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 9px 12px;
+      background: linear-gradient(160deg, #FFB02E 0%, #FF9900 50%, #e07800 100%);
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 800;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.1px;
+      transition: filter .2s, transform .2s, box-shadow .2s;
+      box-shadow: 0 2px 8px rgba(255,153,0,0.22);
+    }
+    .amazon-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 5px 16px rgba(255,153,0,0.35);
+    }
+    .amazon-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    /* ══════════════════════════════════
+       BRAND STORY STRIP
+    ══════════════════════════════════ */
+    .brand-strip {
+      background: linear-gradient(135deg, var(--teal-deep) 0%, var(--teal-dark) 50%, #45c5de 100%);
+      padding: 40px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .brand-strip-left { color: #fff; max-width: 520px; }
+    .brand-strip-eyebrow {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      opacity: 0.75;
+      margin-bottom: 8px;
+    }
+    .brand-strip-title {
+      font-size: 1.8rem;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .brand-strip-desc {
+      font-size: 0.88rem;
+      opacity: 0.85;
+      line-height: 1.65;
+    }
+    .brand-strip-right {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand-value {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 12px;
+      padding: 16px 20px;
+      color: #fff;
+      text-align: center;
+      min-width: 110px;
+    }
+    .brand-value .v-icon { font-size: 1.4rem; margin-bottom: 6px; }
+    .brand-value .v-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      opacity: 0.8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ══════════════════════════════════
+       FOOTER
+    ══════════════════════════════════ */
+    .site-footer {
+      background: var(--white);
+      border-top: 1px solid var(--gray-soft);
+      padding: 24px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .footer-logo img {
+      height: 28px;
+      width: auto;
+      object-fit: contain;
+      opacity: 0.55;
+    }
+    .footer-logo-fallback {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--text-light);
+      letter-spacing: -0.3px;
+    }
+    .footer-info {
+      font-size: 0.73rem;
+      color: var(--text-light);
+      text-align: center;
+      line-height: 1.6;
+    }
+    .footer-updated {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--teal-dark);
+    }
+    .footer-updated::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: var(--teal);
+      border-radius: 50%;
+      display: inline-block;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.5; transform: scale(0.75); }
+    }
+
+    /* ══════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════ */
+    @media (max-width: 1400px) {
+      .product-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (max-width: 1100px) {
+      .product-grid { grid-template-columns: repeat(3, 1fr); }
+      .site-header  { padding: 0 28px; }
+      .hero         { padding: 40px 28px 36px; }
+      .filter-bar   { padding: 0 28px; }
+      .main-wrap    { padding: 28px 28px 48px; }
+      .brand-strip  { padding: 32px 28px; }
+      .site-footer  { padding: 20px 28px; }
+    }
+    @media (max-width: 860px) {
+      .product-grid  { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .hero          { flex-direction: column; align-items: flex-start; }
+      .hero-right    { display: none; }
+      .hero-title    { font-size: 2rem; }
+      .brand-name    { font-size: 1.5rem; }
+      .header-nav    { display: none; }
+    }
+    @media (max-width: 600px) {
+      .site-header  { padding: 0 16px; flex-wrap: wrap; }
+      .hero         { padding: 28px 16px; }
+      .filter-bar   { padding: 0 16px; }
+      .main-wrap    { padding: 20px 16px 40px; }
+      .brand-strip  { padding: 28px 16px; flex-direction: column; }
+      .site-footer  { padding: 18px 16px; flex-direction: column; text-align: center; gap: 8px; }
+      .hero-title   { font-size: 1.65rem; }
+      .hero-stats   { gap: 18px; }
+      .hero-stat-val { font-size: 1.3rem; }
+      .announcement { gap: 10px; font-size: 0.72rem; padding: 8px 12px; }
+    }
+    @media (max-width: 420px) {
+      .product-grid { grid-template-columns: 1fr; }
+      .brand-name   { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ ANNOUNCEMENT BAR ══ -->
+  <div class="announcement">
+    <span>FREE & FAST SHIPPING ON ALL ORDERS</span>
+    <span>1 YEAR WARRANTY ON EAR DRYER</span>
+    <span>100% ALL-NATURAL INGREDIENTS</span>
+    <span>AMERICAN OWNED SMALL BUSINESS</span>
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header class="site-header">
+    <div class="header-brand">
+      <div class="brand-logo-box">
+        <img
+          src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ff1ccf28-c2e9-4675-859d-46b59121c145._CR0%2C0%2C3000%2C600_SX3000_.jpg"
+          alt="Whisper Ear Care"
+          id="headerLogoImg"
+          onerror="this.style.display='none'; document.getElementById('headerLogoFallback').style.display='block';"
+        />
+        <div id="headerLogoFallback" style="display:none; font-size:1.2rem; font-weight:900; color:var(--text-dark); letter-spacing:-0.5px;">
+          🌊 <span style="color:var(--teal-dark);">Whisper</span>
+        </div>
+      </div>
+      <div class="brand-divider"></div>
+      <div class="brand-text-group">
+        <div class="brand-name">Whisper <em>Ear Care</em></div>
+        <div class="brand-tagline">Official Amazon Store · All Products</div>
+      </div>
+    </div>
+
+    <nav class="header-nav">
+      <a href="#" class="nav-pill active">
+        <span class="nav-dot"></span>All Products
+      </a>
+      <a href="#" class="nav-pill">Ear Dryers</a>
+      <a href="#" class="nav-pill">Ear Drops</a>
+      <a href="#" class="nav-pill">Ear Plugs</a>
+      <a href="#" class="nav-pill">🐾 Pet</a>
+    </nav>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-badge">Official Amazon Store Dashboard</div>
+      <h1 class="hero-title">
+        Keep ears <span class="accent">dry, healthy</span><br>
+        and infection-free.
+      </h1>
+      <p class="hero-desc">
+        All-natural ear care products designed to prevent swimmer's ear,
+        remove trapped moisture, and support long-term ear health — for humans and pets.
+      </p>
+      <div class="hero-stats" id="heroStats">
+        <div class="hero-stat">
+          <div class="hero-stat-val">10</div>
+          <div class="hero-stat-lbl">Active Listings</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroAvgRating">4.4<span class="unit">★</span></div>
+          <div class="hero-stat-lbl">Avg. Rating</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroTotalReviews">—</div>
+          <div class="hero-stat-lbl">Total Reviews</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroPriceRange">—</div>
+          <div class="hero-stat-lbl">Price Range</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-badge-card">
+        <div class="icon">🌊</div>
+        <div class="val">All<br>Natural</div>
+        <div class="lbl">Formula</div>
+      </div>
+      <div class="hero-badge-card">
+        <div class="icon">🇺🇸</div>
+        <div class="val">USA</div>
+        <div class="lbl">Owned Brand</div>
+      </div>
+      <div class="hero-badge-card">
+        <div class="icon">⭐</div>
+        <div class="val">4.4</div>
+        <div class="lbl">Star Average</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FILTER BAR ══ -->
+  <div class="filter-bar">
+    <button class="filter-tab active" onclick="filterCards('all', this)">
+      All Products <span class="count">10</span>
+    </button>
+    <button class="filter-tab" onclick="filterCards('dryer', this)">
+      Ear Dryers <span class="count">2</span>
+    </button>
+    <button class="filter-tab" onclick="filterCards('drops', this)">
+      Ear Drops &amp; Oil <span class="count">2</span>
+    </button>
+    <button class="filter-tab" onclick="filterCards('plugs', this)">
+      Ear Plugs <span class="count">3</span>
+    </button>
+    <button class="filter-tab" onclick="filterCards('bundle', this)">
+      Bundles <span class="count">1</span>
+    </button>
+    <button class="filter-tab" onclick="filterCards('pet', this)">
+      🐾 Pet Care <span class="count">2</span>
+    </button>
+  </div>
+
+  <!-- ══ MAIN PRODUCT GRID ══ -->
+  <main class="main-wrap">
+    <div class="grid-header">
+      <div class="grid-title"><strong id="visibleCount">10</strong> products in your store</div>
+      <div class="sort-row">
+        Sort by:
+        <span class="sort-chip active">Top Rated</span>
+        <span class="sort-chip">Price: Low</span>
+        <span class="sort-chip">Most Reviews</span>
+      </div>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <!-- ══ BRAND STORY STRIP ══ -->
+  <section class="brand-strip">
+    <div class="brand-strip-left">
+      <div class="brand-strip-eyebrow">About Whisper Ear Care</div>
+      <div class="brand-strip-title">Say goodbye to swimmer's ear</div>
+      <div class="brand-strip-desc">
+        Whisper Ear Care makes all-natural ear health products designed to keep ears clean, dry,
+        and free from infection. From our flagship Ear Dryer to organic Ear Oil and all-natural
+        Ear Drops — every product is crafted with 100% natural ingredients for the whole family.
+      </div>
+    </div>
+    <div class="brand-strip-right">
+      <div class="brand-value">
+        <div class="v-icon">🌿</div>
+        <div class="v-label">100% Natural</div>
+      </div>
+      <div class="brand-value">
+        <div class="v-icon">🔬</div>
+        <div class="v-label">Clinically Tested</div>
+      </div>
+      <div class="brand-value">
+        <div class="v-icon">🐾</div>
+        <div class="v-label">Pet Safe</div>
+      </div>
+      <div class="brand-value">
+        <div class="v-icon">📦</div>
+        <div class="v-label">Fast Shipping</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer">
+    <div class="footer-logo">
+      <img
+        src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ff1ccf28-c2e9-4675-859d-46b59121c145._CR0%2C0%2C3000%2C600_SX3000_.jpg"
+        alt="Whisper Ear Care"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+      />
+      <div class="footer-logo-fallback" style="display:none;">Whisper Ear Care</div>
+    </div>
+    <div class="footer-info">
+      © 2025 Whisper Ear Care &nbsp;·&nbsp; Amazon Seller Dashboard &nbsp;·&nbsp; All product data sourced from Amazon.com<br>
+      <span style="font-size:0.67rem; opacity:0.7;">This is an internal brand dashboard and is not affiliated with or endorsed by Amazon.com, Inc.</span>
+    </div>
+    <div class="footer-updated" id="lastUpdated">Last Updated: —</div>
+  </footer>
+
+  <script>
+    /* ══════════════════════════════════════════
+       PRODUCT DATA — All 10 Whisper Ear Care Listings
+    ══════════════════════════════════════════ */
+    const products = [
+      {
+        name: "Ear Dryer + Case | Rechargeable Ear Water Drying Aid with Red Light Therapy — Delivers Gentle Warm Air to Combat Swimmer's Ear",
+        image: "https://m.media-amazon.com/images/I/51Y9Iss9SQL._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0BWMRZNBC",
+        rating: 4.4,
+        reviewCount: 487,
+        salesRank: "#56,226 in Health & Household",
+        subRank: "#124 in Earwax Removal",
+        price: "49.99",
+        badge: "bestseller",
+        prime: true,
+        category: "dryer",
+        url: "https://www.amazon.com/Rechargable-Delivers-regenerative-Annoying-Swimmers/dp/B0BWMRZNBC?ref_=ast_sto_dp"
+      },
+      {
+        name: "Whisper Ear Drops | 2oz | All Natural Swimmer's Ear Drops for Adults | Combat Swimmer's Ear with Acetic Acid & Natural Ingredients",
+        image: "https://m.media-amazon.com/images/I/61e7CEy6N3L._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0CL7LJGNY",
+        rating: 4.3,
+        reviewCount: 312,
+        salesRank: "#145,962 in Health & Household",
+        subRank: "#96 in Ear Drops",
+        price: "19.99",
+        badge: null,
+        prime: true,
+        category: "drops",
+        url: "https://www.amazon.com/Whisper-Natural-Swimmers-Adults-Combat/dp/B0CL7LJGNY?ref_=ast_sto_dp"
+      },
+      {
+        name: "Whisper Ear Pieces | 4 Replacement Ear Pieces for The Whisper Ear Dryer + Storage Case | Combat Annoying Swimmer's Ear & Remove Stuck Water",
+        image: "https://m.media-amazon.com/images/I/51fYDmuxeVL._AC_SY300_SX300_QL70_ML2_.jpg",
+        asin: "B0CKY5HB68",
+        rating: 4.5,
+        reviewCount: 198,
+        salesRank: "#272,606 in Health & Household",
+        subRank: "#1,984 in Ear Care",
+        price: "14.99",
+        badge: null,
+        prime: true,
+        category: "dryer",
+        url: "https://www.amazon.com/Whisper-Replacement-Storage-Annoying-Swimmers/dp/B0CKY5HB68?ref_=ast_sto_dp"
+      },
+      {
+        name: "Ear Oil Drops | Garlic Mullein Ear Drops for Ear Infections, Ear Wax Removal, Itchy Ears & Earache | Swimmer's Ear | All Natural Organic Ingredients",
+        image: "https://m.media-amazon.com/images/I/71jF3SJZEBL._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0DC76M1R3",
+        rating: 4.4,
+        reviewCount: 276,
+        salesRank: "#101,564 in Health & Household",
+        subRank: "#69 in Ear Drops",
+        price: "13.99",
+        badge: "choice",
+        prime: true,
+        category: "drops",
+        url: "https://www.amazon.com/Mullein-Earache-Swimmers-Removal-Ingredients/dp/B0DC76M1R3?ref_=ast_sto_dp"
+      },
+      {
+        name: "Whisper Silicone Ear Plugs 14pc | Soft Reusable Ear Plugs for Swimming, Sleep, Travel & Noise | Moldable Comfort Fit | Waterproof Swim Ear Plugs",
+        image: "https://m.media-amazon.com/images/I/71r5bPNiNML._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0FGGG5G15",
+        rating: 4.6,
+        reviewCount: 143,
+        salesRank: "#88,341 in Health & Household",
+        subRank: "#12 in Swimming Earplugs",
+        price: "16.99",
+        badge: "choice",
+        prime: true,
+        category: "plugs",
+        url: "https://www.amazon.com/Whisper-Silicone-Reusable-Swimming-Waterproof/dp/B0FGGG5G15?ref_=ast_sto_dp&th=1"
+      },
+      {
+        name: "Whisper Silicone Ear Plugs 6pc | Reusable Swimming Ear Plugs | Waterproof Swim Earplugs for Adults & Kids",
+        image: "https://m.media-amazon.com/images/I/71r5bPNiNML._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0FGG5T5JC",
+        rating: 4.5,
+        reviewCount: 89,
+        salesRank: "#112,440 in Health & Household",
+        subRank: "#18 in Swimming Earplugs",
+        price: "12.99",
+        badge: "new",
+        prime: true,
+        category: "plugs",
+        url: "https://www.amazon.com/Whisper-Silicone-Reusable-Swimming-Waterproof/dp/B0FGG5T5JC?ref_=ast_sto_dp&th=1"
+      },
+      {
+        name: "Whisper Silicone Ear Plugs 10pc | Reusable Swimming Ear Plugs | Waterproof Swim Earplugs for Adults & Kids",
+        image: "https://m.media-amazon.com/images/I/71r5bPNiNML._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0FGFT888L",
+        rating: 4.5,
+        reviewCount: 76,
+        salesRank: "#134,882 in Health & Household",
+        subRank: "#22 in Swimming Earplugs",
+        price: "14.99",
+        badge: "new",
+        prime: true,
+        category: "plugs",
+        url: "https://www.amazon.com/Whisper-Silicone-Reusable-Swimming-Waterproof/dp/B0FGFT888L?ref_=ast_sto_dp&th=1"
+      },
+      {
+        name: "Swimmer's Ear Kit | Silicone Ear Plugs + Complete Swimmer's Ear Protection Bundle | Swimming Ear Care for Adults & Kids",
+        image: "https://m.media-amazon.com/images/I/71F86hMtFGL._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0G2F6BM4R",
+        rating: 4.5,
+        reviewCount: 62,
+        salesRank: "#198,553 in Health & Household",
+        subRank: "#34 in Ear Care Products",
+        price: "29.99",
+        badge: "new",
+        prime: true,
+        category: "bundle",
+        url: "https://www.amazon.com/Swimmers-Silicone-Complete-Swimming-Protection/dp/B0G2F6BM4R?ref_=ast_sto_dp"
+      },
+      {
+        name: "Pet Ear Care Kit | Ear Dryer with Pet Ear Pieces | Dog Ear Moisture Relief | Natural Dog Ear Drying Alternative | Remove Water from Pet Ears",
+        image: "https://m.media-amazon.com/images/I/51SztnRMPHL._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0G2FG268Y",
+        rating: 4.3,
+        reviewCount: 54,
+        salesRank: "#221,847 in Health & Household",
+        subRank: "#48 in Pet Ear Care",
+        price: "44.99",
+        badge: "pet",
+        prime: true,
+        category: "pet",
+        url: "https://www.amazon.com/Moisture-Natural-Alternative-Swimming-Bathing/dp/B0G2FG268Y?ref_=ast_sto_dp"
+      },
+      {
+        name: "Pet Ear Pieces | Dog & Cat Ear Dryer Replacement Pieces | Ear Infection Alternative | Helps Prevent Pet Ear Infections After Swimming & Bathing",
+        image: "https://m.media-amazon.com/images/I/51SztnRMPHL._AC_SX300_SY300_QL70_ML2_.jpg",
+        asin: "B0DSCC7L53",
+        rating: 4.2,
+        reviewCount: 38,
+        salesRank: "#308,120 in Health & Household",
+        subRank: "#72 in Pet Ear Care",
+        price: "12.99",
+        badge: "pet",
+        prime: false,
+        category: "pet",
+        url: "https://www.amazon.com/Pet-Ear-Pieces-Infection-Alternative/dp/B0DSCC7L53?ref_=ast_sto_dp"
+      }
+    ];
+
+    /* ── Star renderer ── */
+    function renderStars(rating) {
+      let html = '<div class="stars-visual">';
+      for (let i = 1; i <= 5; i++) {
+        if (rating >= i)            html += '<span class="s s-full">★</span>';
+        else if (rating >= i - 0.5) html += '<span class="s s-half">★</span>';
+        else                        html += '<span class="s s-empty">★</span>';
+      }
+      return html + '</div>';
+    }
+
+    /* ── Number formatter ── */
+    function fmt(n) {
+      return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : n.toString();
+    }
+
+    /* ── Badge HTML ── */
+    function badgeHtml(badge) {
+      if (!badge) return '';
+      const map = {
+        choice:     ['badge-choice',  "Amazon's Choice"],
+        bestseller: ['badge-seller',  'Best Seller'],
+        new:        ['badge-new',     'New Arrival'],
+        pet:        ['badge-pet',     '🐾 Pet']
+      };
+      const [cls, label] = map[badge] || [];
+      return cls ? `<div class="badge ${cls}">${label}</div>` : '';
+    }
+
+    /* ── Build a card ── */
+    function buildCard(p) {
+      const [dollars, cents] = p.price.split('.');
+      const card = document.createElement('div');
+      card.className = 'product-card';
+      card.dataset.category = p.category;
+      card.innerHTML = `
+        <div class="card-img">
+          ${badgeHtml(p.badge)}
+          <img
+            src="${p.image}"
+            alt="${p.name}"
+            loading="lazy"
+            onerror="this.src='https://placehold.co/300x300/eaf8fc/5ccfe6?text=Whisper';"
+          />
+          <div class="asin-tag">${p.asin}</div>
+        </div>
+        <div class="card-body">
+          <div class="card-name">${p.name}</div>
+
+          <div class="stars-row">
+            ${renderStars(p.rating)}
+            <span class="rating-val">${p.rating.toFixed(1)}</span>
+            <span class="review-ct">
+              <a href="${p.url}" target="_blank" rel="noopener">${fmt(p.reviewCount)} ratings</a>
+            </span>
+          </div>
+
+          <div class="rank-pill">
+            <span class="rank-icon">📊</span>
+            <div class="rank-text">
+              <div class="rank-main">${p.salesRank}</div>
+              <div class="rank-sub">${p.subRank}</div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <div class="price-line">
+              <span class="price-dollar">$</span>
+              <span class="price-val">${dollars}<sup style="font-size:0.7rem;font-weight:700;vertical-align:super;">${cents}</sup></span>
+              ${p.prime ? '<div class="prime-badge">prime</div>' : ''}
+            </div>
+            <a class="amazon-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.23 10.56v-.05c-.96.12-2.17.2-3.01.65-.9.49-1.5 1.35-1.5 2.71 0 1.72.9 2.58 2.04 2.58.89 0 1.38-.28 2.06-.97l.08-.09c.39-.42.65-.72.73-.73h.09l.02.02c.09.34.23.82.45 1.17.11.17.27.27.45.27.16 0 .35-.07.51-.18l.03-.03c.61-.46 1.08-.93 1.08-1.21 0-.22-.11-.34-.23-.47-.29-.31-.57-.62-.57-1.4v-2.84c0-1.22.09-2.35-.83-3.22-.73-.7-1.9-.95-2.82-.95-1.54 0-3.27.52-3.9 2.12-.09.24.07.38.22.42l1.62.37c.19.04.34-.14.4-.31.2-.64.73-1.01 1.42-1.01.42 0 .91.17 1.15.54.25.39.22.91.22 1.37v.24zm-.04 2.97c-.36.59-.92.92-1.46.92-.81 0-1.28-.62-1.28-1.54 0-1.55.94-1.86 1.97-2.08.51-.1.98-.13 1.37-.14v.37c0 .93.02 1.7-.6 2.47zm8.28 1.72c-.25.18-.62.19-.9.08-1.26-.97-1.49-1.42-2.19-2.35-.02-.02-.04-.04-.06-.07-1.15 1.14-1.96 1.47-3.45 1.47-1.76 0-3.13-1.09-3.13-3.26 0-1.7.93-2.85 2.25-3.41 1.14-.49 2.74-.58 3.96-.71v-.27c0-.49.04-1.06-.25-1.48-.28-.41-.8-.57-1.27-.57-.83 0-1.59.44-1.78 1.32-.04.2-.2.39-.41.4l-2.29-.25c-.19-.04-.41-.2-.35-.49C12.17 3.6 14.54 3 16.63 3c1.08 0 2.49.29 3.34 1.1 1.08 1 .97 2.34.97 3.8v3.44c0 1.03.43 1.49.83 2.04.15.19.17.42 0 .57l-2.3 1.3zm1.21 2.36c-5.22 3.47-12.8 5.32-19.33 2.83C1.56 19.57 0 18.44 0 18.44s2.84 3.4 8.39 4.62c6.15 1.37 11.82-.65 13.99-3.49.45-.57-.18-1.14-.7-.77z"/>
+              </svg>
+              View on Amazon
+            </a>
+          </div>
+        </div>
+      `;
+      return card;
+    }
+
+    /* ── Render all cards ── */
+    const grid = document.getElementById('productGrid');
+    products.forEach(p => grid.appendChild(buildCard(p)));
+
+    /* ── Filter functionality ── */
+    function filterCards(cat, btn) {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+
+      const cards = grid.querySelectorAll('.product-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const show = cat === 'all' || card.dataset.category === cat;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      document.getElementById('visibleCount').textContent = visible;
+    }
+
+    /* ── Summary stats ── */
+    const avg = products.reduce((a, p) => a + p.rating, 0) / products.length;
+    const totalRev = products.reduce((a, p) => a + p.reviewCount, 0);
+    const prices = products.map(p => parseFloat(p.price));
+    const minP = Math.min(...prices).toFixed(2);
+    const maxP = Math.max(...prices).toFixed(2);
+
+    document.getElementById('heroAvgRating').innerHTML = avg.toFixed(1) + '<span class="unit">★</span>';
+    document.getElementById('heroTotalReviews').innerHTML = fmt(totalRev) + '<span class="unit"> reviews</span>';
+    document.getElementById('heroPriceRange').innerHTML = '$' + minP.split('.')[0] + '<span class="unit">–$' + maxP + '</span>';
+
+    /* ── Footer date ── */
+    const d = new Date();
+    document.getElementById('lastUpdated').textContent =
+      'Last Updated: ' + d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  </script>
+
+</body>
+</html>
